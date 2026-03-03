@@ -1,9 +1,9 @@
 package dev.jacobeager;
 
 public class Game {
-	int q1AScore, q1APred, q1BScore, q1BPred, 
-		q2AScore, q2APred, q2BScore, q2BPred, 
-		q3AScore, q3APred, q3BScore, q3BPred, 
+	int q1APred, q1BPred, 
+		q2APred, q2BPred, 
+		q3APred, q3BPred, 
 		finalScoreA, finalScoreB;
 	String teamA, teamB;
 

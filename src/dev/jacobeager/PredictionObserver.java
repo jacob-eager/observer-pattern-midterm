@@ -21,24 +21,18 @@ public class PredictionObserver implements Observer {
 					predB = pointsTeamB * 4;
 					currPred.q1APred = predA;
 					currPred.q1BPred = predB;
-					currPred.q1AScore = pointsTeamA;
-					currPred.q1BScore = pointsTeamB;
 					break;
 				case 2:
 					predA = pointsTeamA * 2;
 					predB = pointsTeamB * 2;
 					currPred.q2APred = predA;
 					currPred.q2BPred = predB;
-					currPred.q2AScore = pointsTeamA;
-					currPred.q2BScore = pointsTeamB;
 					break;
 				case 3:
 					predA = (int) Math.round(pointsTeamA * (4.0 / 3.0));
 					predB = (int) Math.round(pointsTeamB * (4.0 / 3.0));
 					currPred.q3APred = predA;
 					currPred.q3BPred = predB;
-					currPred.q3AScore = pointsTeamA;
-					currPred.q3BScore = pointsTeamB;
 					break;
 			}
 			System.out.print("Predicted Score: ");
